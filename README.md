@@ -200,10 +200,6 @@ A collection of languages, frameworks, platforms, and technologies I've worked w
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Redwiat&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=00BC69&amp;fire=00BC69&amp;currStreakLabel=00BC69" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Redwiat&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;title_color=00BC69&amp;icon_color=00BC69" alt="GitHub stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Redwiat&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark&amp;title_color=00BC69" alt="Most used languages" height="165" />
 </p>
